@@ -1,16 +1,10 @@
-Bekele,
+Bekele: ETo Zone maps are still very popular.  Everyone still likes to use this.  Neil finds that it's still very popular for outreach.  There were limitations when the product was developed.  It's time for some better estimated.  There are some zones, that are pretty spread out.  There are new types of data.
 
-The ETo Zone maps are still very popular.  Everyone still likes to use this.  Neil finds that it's still very popular.  
-There were limitations when the product was developed.  It's time for some better estimated. 
-There are some zones, that are pretty spread out.  There are new types of data.
+There was some input from local experts.  In some cases, they used the HS equation, although there are areas of concern with HS data.
 
-There was some input from local experts.  
-In some cases, they used the HS equation, although there are areas of concern with HS data.
+Rick: Average Daily ETo calculated for Jun,July and Aug.  Then they drew lines in terms of ISO lines.  They used HS for areas that didn't have CIMIS stations.  They also included U2 and Rs for the ISO lines.  To calculate. They went into 1/2 mm increments. They included TOPO maps when they did the ISO lines
 
-Average Daily ETo Make for Jun, July and Aug.  Then they drew lines in terms of ISO lines.  They used HS for areas that have CIMIS stations.  They also included WS and Rs.  To calculate. They went into 1/2 mm increments. 
-They included TOPO maps when they did the estimations.
-
-From that locations, they had about 10 regions.  Then, the next thing they did was to break these areas using Spring, They used a climate map to make sure the lines were consistent.  Then they got Dave Jones, and then limited it to 18 zones.
+From that locations, they had about 10 regions.  Then, the next thing they did was to break these areas using Spring values. They used a climate map to make sure the lines were consistent.  Dave Jones did the map and then limited it to 18 zones.
 
 Some of this came from HS data calculations.
 
