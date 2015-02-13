@@ -8,7 +8,6 @@ Todo:
 ** Update Spatial CIMIS wind speed
 ** Consider WRF-ACASA for Bay Delta
 
-
 Estimates of ET, Sac, San Joaq.  
  
 - CalSIMETAW
@@ -39,8 +38,10 @@ List of People:
 - Neon Mobile Flux towers
 - ___Q
 
-Quinn asks Susan about ET projects. Hyspiri
+Quinn asks Susan about ET projects. 
+Hyspiri, 
 
+The NEON data is so delayed, and there are non-planned for the delta.  There are supposed to be mobile stations when they are ready, but everything is going very slowly.  
 
 ## Tariq GIS Meeting
 
@@ -65,3 +66,14 @@ We have NASS-CDL,
 2014 - 
 
 Can we somehow
+
+Fish and WIldlfe Drought task force, mapping invasive eqautuc weeds.
+They flew the entire delta in early November, with the AVIRIS Next GEen Instrument,
+5nm bands (400) at 2.5 m resolution
+
+If we could get a summer, one, that would be helpful.  Boating and Waterways wants to fly it again.  Maybe we could get both purposes for that. 
+
+
+
+
+
